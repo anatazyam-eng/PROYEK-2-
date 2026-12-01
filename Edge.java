@@ -1,4 +1,4 @@
-public class DaftarInt {
+public class Edge {
     private int[] data = new int[4];
     private int ukuran = 0;
 
