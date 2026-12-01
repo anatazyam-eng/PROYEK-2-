@@ -15,10 +15,10 @@ public class PembacaFile {
     }
 
     public static GrafMK bacaMatakuliah(String path) throws IOException {
-        int jumlahData = hitungBaris(path) - 1;          // dikurangi baris header
+        int jumlahData = hitungBaris(path) - 1;         
         GrafMK graf = new GrafMK(jumlahData);
         try (BufferedReader br = new BufferedReader(new FileReader(path))) {
-            br.readLine();                                // lewati header
+            br.readLine();                                
             String line;
             while ((line = br.readLine()) != null) {
                 line = line.trim();
@@ -37,7 +37,7 @@ public class PembacaFile {
 
     public static void bacaPrasyarat(String path, GrafMK graf) throws IOException {
         try (BufferedReader br = new BufferedReader(new FileReader(path))) {
-            br.readLine();                                // lewati header
+            br.readLine();                                
             String line;
             while ((line = br.readLine()) != null) {
                 line = line.trim();
