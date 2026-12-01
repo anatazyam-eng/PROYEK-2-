@@ -1,8 +1,8 @@
 public class DataMahasiswa {
-    public final String semesterBerikutnya;       // GANJIL atau GENAP
-    public final TabelHash<Boolean> lulus;        // himpunan kode MK lulus
+    public String semesterBerikutnya;  
+    public boolean[] lulus;            
 
-    public DataMahasiswa(String semesterBerikutnya, TabelHash<Boolean> lulus) {
+    public DataMahasiswa(String semesterBerikutnya, boolean[] lulus) {
         this.semesterBerikutnya = semesterBerikutnya;
         this.lulus = lulus;
     }
